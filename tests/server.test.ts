@@ -1,5 +1,5 @@
 import request from 'supertest'
-import { app } from '../server'
+import { app } from '../src/server'
 
 test('returns matching card title', async () => {
   const response = await request(app).get('/cards/card001')

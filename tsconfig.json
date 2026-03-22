@@ -6,7 +6,15 @@
     "esModuleInterop": true,
     "resolveJsonModule": true,
     "skipLibCheck": true,
-    "target": "es2018"
+    "target": "es2018",
+    "types": [
+      "jest",
+      "node"
+    ]
   },
-  "include": ["src/**/*"]
+  "include": [
+    "src/**/*",
+    "tests/**/*",
+    "tests"
+  ]
 }
